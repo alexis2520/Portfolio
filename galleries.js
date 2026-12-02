@@ -1020,7 +1020,7 @@ window.GALLERIES = [
   "date": "Saison 2026-2027",
   "cat": "Sport",
   "folder": "Photo_badminton-en-haute-loire",
-  "cover": "dorian",
+  "cover": "dodo",
   "photos": [
    [
     "01099447",
@@ -1137,6 +1137,16 @@ window.GALLERIES = [
     507,
     900
    ]
+  ],
+  "tpos": [
+   50,
+   7.476189022972472,
+   1
+  ],
+  "cpos": [
+   50,
+   53.92712921266131,
+   1
   ]
  }
 ];
