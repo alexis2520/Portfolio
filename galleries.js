@@ -478,7 +478,7 @@ window.GALLERIES = [
  {
   "id": "badminton-haute-loire",
   "title": "Badminton en Haute-Loire",
-  "date": "Année 2026",
+  "date": "Saison 2025-2026",
   "cat": "Sport",
   "folder": "Photo_BAD",
   "cover": "P1002391",
@@ -1013,6 +1013,131 @@ window.GALLERIES = [
    1
   ],
   "thumb": "P1095946"
+ },
+ {
+  "id": "badminton-en-haute-loire",
+  "title": "Badminton en Haute-Loire",
+  "date": "Saison 2026-2027",
+  "cat": "Sport",
+  "folder": "Photo_badminton-en-haute-loire",
+  "cover": "dorian",
+  "photos": [
+   [
+    "01099447",
+    507,
+    900
+   ],
+   [
+    "01122062",
+    507,
+    900
+   ],
+   [
+    "ADRI",
+    675,
+    900
+   ],
+   [
+    "anais",
+    675,
+    900
+   ],
+   [
+    "audrey",
+    675,
+    900
+   ],
+   [
+    "BENJAMIN",
+    675,
+    900
+   ],
+   [
+    "benji",
+    675,
+    900
+   ],
+   [
+    "DOD",
+    675,
+    900
+   ],
+   [
+    "dodo",
+    675,
+    900
+   ],
+   [
+    "dorian",
+    675,
+    900
+   ],
+   [
+    "dorian-bis",
+    675,
+    900
+   ],
+   [
+    "eliot",
+    675,
+    900
+   ],
+   [
+    "EMMA",
+    675,
+    900
+   ],
+   [
+    "gege",
+    675,
+    900
+   ],
+   [
+    "GEGE-1",
+    675,
+    900
+   ],
+   [
+    "ILO-1",
+    675,
+    900
+   ],
+   [
+    "imran",
+    675,
+    900
+   ],
+   [
+    "jade",
+    675,
+    900
+   ],
+   [
+    "leo",
+    675,
+    900
+   ],
+   [
+    "leo-1",
+    675,
+    900
+   ],
+   [
+    "P1109977",
+    507,
+    900
+   ],
+   [
+    "P1110823",
+    507,
+    900
+   ],
+   [
+    "test-anna",
+    507,
+    900
+   ]
+  ]
  }
 ];
 window.VIDEOS = [
